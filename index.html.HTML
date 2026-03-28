@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Schedule</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin: 0;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: #333;
+        }
+
+        header{
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+        }
+
+        .container{
+            padding: 20px;
+        }
+
+        .card{
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 12px;
+            box-shadow: 0 0 10px gray;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: scale(1.02);
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td{
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th{
+            background: #4CAF50;
+            color: white;
+        }
+
+        progress{
+            width: 100%;
+            height: 20px;
+        }
+
+        button{
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #45a049;
+        }
+
+        textarea{
+            width: 100%;
+            height: 100px;
+        }
+
+        fieldset{
+            border: 2px solid #4CAF50;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        legend{
+            font-weight: bold;
+        }
+
+        iframe{
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        marquee{
+            color: yellow;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>📚 Study Schedule Website</h1>
+    <marquee>🔥 Stay Focused, Study Daily, Achieve Success! 🔥</marquee>
+</header>
+
+<div class="container">
+
+    <!-- Timetable -->
+    <div class="card">
+        <h2>📅 Weekly Timetable</h2>
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Subject</th>
+            </tr>
+            <tr><td>Monday</td><td>HTML</td></tr>
+            <tr><td>Tuesday</td><td>CSS</td></tr>
+            <tr><td>Wednesday</td><td>C Programming</td></tr>
+            <tr><td>Thursday</td><td>Math</td></tr>
+            <tr><td>Friday</td><td>Electronics</td></tr>
+        </table>
+    </div>
+
+    <!-- Goals using fieldset -->
+    <div class="card">
+        <fieldset>
+            <legend>🎯 Today's Goals</legend>
+            <ul>
+                <li>Complete HTML Chapter</li>
+                <li>Practice 5 Programs</li>
+            </ul>
+        </fieldset>
+    </div>
+
+    <!-- Progress -->
+    <div class="card">
+        <h2>📊 Progress</h2>
+        <progress value="70" max="100"></progress>
+    </div>
+
+    <!-- Notes using details -->
+    <div class="card">
+        <h2>📝 Notes</h2>
+
+        <details>
+            <summary>📘 HTML Notes</summary>
+            <p>HTML is used to create structure of webpage.</p>
+        </details>
+
+        <details>
+            <summary>📗 CSS Notes</summary>
+            <p>CSS is used for styling the webpage.</p>
+        </details>
+
+    </div>
+
+    <!-- Button -->
+    <div class="card">
+        <h2>🚀 Start Study</h2>
+        <button>Start Now</button>
+    </div>
+
+    <!-- Video using iframe -->
+    <div class="card">
+        <h2>🎥 Study Video</h2>
+        <iframe height="250"
+        src="https://www.youtube.com/embed/tVzUXW6siu0">
+        </iframe>
+    </div>
+
+</div>
+
+</body>
+</html>
